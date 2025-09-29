@@ -6,12 +6,20 @@
     box-sizing: border-box;
 }
 
+html, body {
+    height: 100%;
+}
+
 body {
     font-family: "Poppins";
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;  
+    background: linear-gradient(#4a4e69, white);    
 }
 
 header {
-    background: #333;
+    background: linear-gradient(135deg, #003566, black);
     text-align: center;
     padding: 20px;
     color: whitesmoke;
@@ -19,32 +27,48 @@ header {
 
 main {
     display: flex;
+    flex: 1; 
+    /* flex-wrap: wrap; */
     gap: 20px;
     padding: 20px;
     max-width: 1200px;
     margin: auto;
 }
 
-main article {
-    text-align: center;
+main section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
 }
 
-main h1 {
-    font-size: 1.3rem;
+main section p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
 }
 
 main section {
-    flex: 3;
-    background: #333;
+    flex: 1;
+    min-width: 300px;
+    min-height: 200px;
+    background: linear-gradient(#457b9d, black);
     color: whitesmoke;
     padding: 15px;
-    border-radius: 5px;
+    border-radius: 10px;
+    /* min-width: 250px; */
+    text-align: center;
+    position: relative;
+}
+
+main section:hover {
+    background: linear-gradient(#003566, #06d6a0);
+    cursor: pointer;
 }
 
 footer {
-    background: #333;
+    background: linear-gradient(140deg, black, #003566);
     color: whitesmoke;
     text-align: center;
     padding: 15px;
-    margin-top: 20px;
 }
